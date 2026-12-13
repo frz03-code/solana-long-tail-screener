@@ -1,0 +1,67 @@
+{
+  "source": "SAMPLE data (no COINGECKO_API_KEY set) — not live pools",
+  "generatedAt": "2026-12-13T02:41:05.827Z",
+  "attribution": "Data: CoinGecko",
+  "rows": [
+    {
+      "name": "EXAMPLE-A/SOL",
+      "address": null,
+      "liquidityUsd": 4200,
+      "volume24hUsd": 61000,
+      "poolAgeHours": 3,
+      "priceChange24hPct": 238,
+      "topHolderPct": null,
+      "score": 85,
+      "band": "HIGH",
+      "reasons": [
+        "+30 liquidity only $4,200",
+        "+20 24h volume 14.5x liquidity (churn/wash risk)",
+        "+20 pool is 3h old",
+        "+15 24h price move 238%"
+      ]
+    },
+    {
+      "name": "EXAMPLE-B/SOL",
+      "address": null,
+      "liquidityUsd": 38000,
+      "volume24hUsd": 52000,
+      "poolAgeHours": 50,
+      "priceChange24hPct": -46,
+      "topHolderPct": null,
+      "score": 46,
+      "band": "MEDIUM",
+      "reasons": [
+        "+18 thin liquidity $38,000",
+        "+10 24h volume 1.4x liquidity",
+        "+10 pool is 2d old",
+        "+8 24h price move -46%"
+      ]
+    },
+    {
+      "name": "EXAMPLE-C/SOL",
+      "address": null,
+      "liquidityUsd": 210000,
+      "volume24hUsd": 90000,
+      "poolAgeHours": 720,
+      "priceChange24hPct": 6,
+      "topHolderPct": null,
+      "score": 8,
+      "band": "LOWER",
+      "reasons": [
+        "+8 modest liquidity $210,000"
+      ]
+    },
+    {
+      "name": "EXAMPLE-D/SOL",
+      "address": null,
+      "liquidityUsd": 940000,
+      "volume24hUsd": 130000,
+      "poolAgeHours": 2160,
+      "priceChange24hPct": 2,
+      "topHolderPct": null,
+      "score": 0,
+      "band": "LOWER",
+      "reasons": []
+    }
+  ]
+}

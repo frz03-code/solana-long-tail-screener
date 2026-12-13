@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>Solana Long-Tail Risk Screener (sample data)</title>
+<style>body{font-family:system-ui;margin:2rem;background:#0b1020;color:#e8ecf8}table{border-collapse:collapse;width:100%}td,th{padding:.5rem;border-bottom:1px solid #2a3355;text-align:left}.HIGH{color:#ff7a7a}.MEDIUM{color:#ffd27a}.LOWER{color:#8affc1}small{color:#9aa6c8}</style>
+<h1>Solana Long-Tail Risk Screener</h1><p><small id="src">Loading…</small></p>
+<table><thead><tr><th>Pool</th><th>Liquidity</th><th>Vol 24h</th><th>Age</th><th>Risk</th><th>Why</th></tr></thead><tbody id="rows"></tbody></table>
+<script>
+const pools=[
+ {name:'EXAMPLE-A/SOL',liquidityUsd:4200,volume24hUsd:61000,poolAgeHours:3,priceChange24hPct:238,topHolderPct:44},
+ {name:'EXAMPLE-B/SOL',liquidityUsd:38000,volume24hUsd:52000,poolAgeHours:50,priceChange24hPct:-46,topHolderPct:19},
+ {name:'EXAMPLE-C/SOL',liquidityUsd:210000,volume24hUsd:90000,poolAgeHours:720,priceChange24hPct:6,topHolderPct:9},
+ {name:'EXAMPLE-D/SOL',liquidityUsd:940000,volume24hUsd:130000,poolAgeHours:2160,priceChange24hPct:2,topHolderPct:5}];
+function scorePool(p){let s=0;const r=[];const add=(n,w)=>{s+=n;r.push('+'+n+' '+w)};
+ if(p.liquidityUsd<10000)add(30,'liquidity only $'+p.liquidityUsd.toLocaleString());else if(p.liquidityUsd<50000)add(18,'thin liquidity');else if(p.liquidityUsd<250000)add(8,'modest liquidity');
+ const ratio=p.volume24hUsd/p.liquidityUsd;if(ratio>3)add(20,'volume '+ratio.toFixed(1)+'x liquidity');else if(ratio>1)add(10,'volume '+ratio.toFixed(1)+'x liquidity');
+ if(p.poolAgeHours<24)add(20,'pool '+p.poolAgeHours+'h old');else if(p.poolAgeHours<168)add(10,'pool '+Math.round(p.poolAgeHours/24)+'d old');
+ if(Math.abs(p.priceChange24hPct)>100)add(15,'24h move '+p.priceChange24hPct+'%');else if(Math.abs(p.priceChange24hPct)>40)add(8,'24h move '+p.priceChange24hPct+'%');
+ if(p.topHolderPct>30)add(15,'top holder '+p.topHolderPct+'%');else if(p.topHolderPct>15)add(7,'top holder '+p.topHolderPct+'%');
+ return{score:Math.min(100,s),reasons:r}}
+const band=s=>s>=65?'HIGH':s>=35?'MEDIUM':'LOWER';
+function render(list,label){document.getElementById('src').textContent=label+' · Risk score is explainable: every point lists its reason. Data: CoinGecko.';
+document.getElementById('rows').innerHTML=list.map(p=>{const score=p.score??scorePool(p).score;const reasons=p.reasons??scorePool(p).reasons;
+ return `<tr><td>${p.name}</td><td>$${p.liquidityUsd.toLocaleString()}</td><td>$${p.volume24hUsd.toLocaleString()}</td><td>${p.poolAgeHours}h</td><td class="${band(score)}"><b>${score} ${band(score)}</b></td><td><small>${reasons.join('; ')||'no flags'}</small></td></tr>`}).join('');}
+fetch('data.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>render(d.rows,d.source+' · '+d.generatedAt)).catch(()=>render(pools,'Sample data only'));
+</script>
