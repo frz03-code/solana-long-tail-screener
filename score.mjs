@@ -3,9 +3,9 @@
 export function scorePool(p) {
   let score = 0; const reasons = [];
   const add = (pts, why) => { score += pts; reasons.push(`+${pts} ${why}`); };
-  if (p.liquidityUsd < 10_000) add(30, `liquidity only $${p.liquidityUsd.toLocaleString()}`);
-  else if (p.liquidityUsd < 50_000) add(18, `thin liquidity $${p.liquidityUsd.toLocaleString()}`);
-  else if (p.liquidityUsd < 250_000) add(8, `modest liquidity $${p.liquidityUsd.toLocaleString()}`);
+  if (p.liquidityUsd < 10_000) add(30, `liquidity only $${p.liquidityUsd.toLocaleString('en-US',{maximumFractionDigits:0})}`);
+  else if (p.liquidityUsd < 50_000) add(18, `thin liquidity $${p.liquidityUsd.toLocaleString('en-US',{maximumFractionDigits:0})}`);
+  else if (p.liquidityUsd < 250_000) add(8, `modest liquidity $${p.liquidityUsd.toLocaleString('en-US',{maximumFractionDigits:0})}`);
   const ratio = p.liquidityUsd > 0 ? p.volume24hUsd / p.liquidityUsd : 0;
   if (ratio > 3) add(20, `24h volume ${ratio.toFixed(1)}x liquidity (churn/wash risk)`);
   else if (ratio > 1) add(10, `24h volume ${ratio.toFixed(1)}x liquidity`);
