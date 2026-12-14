@@ -1,10 +1,15 @@
 // Live data layer for the Solana Long-Tail Risk Screener.
-// CoinGecko Long Tail builders get Analyst-plan access: pro base URL +
-// x-cg-pro-api-key header. The key comes from the environment only —
-// never commit it, never paste it in chat.
+// Verified live 2026-12-14 with a CoinGecko Demo key (api.coingecko.com +
+// x-cg-demo-api-key). Set COINGECKO_API_PLAN=pro for a Pro/Analyst key
+// (pro-api.coingecko.com + x-cg-pro-api-key). The key comes from the
+// environment only — never commit it, never paste it in chat.
 import { scorePool, band } from './score.mjs';
 
-const BASE = 'https://pro-api.coingecko.com/api/v3';
+export function apiConfig(plan = process.env.COINGECKO_API_PLAN ?? 'demo') {
+  if (plan === 'pro') return { base: 'https://pro-api.coingecko.com/api/v3', header: 'x-cg-pro-api-key' };
+  if (plan === 'demo') return { base: 'https://api.coingecko.com/api/v3', header: 'x-cg-demo-api-key' };
+  throw new Error(`unknown COINGECKO_API_PLAN: ${plan} (use demo or pro)`);
+}
 
 export function normalizePool(item, now = Date.now()) {
   const a = item?.attributes ?? {};
@@ -35,8 +40,9 @@ export function rankPools(items, now = Date.now()) {
 export async function fetchSolanaPools(kind = 'new_pools', apiKey = process.env.COINGECKO_API_KEY) {
   if (!apiKey) throw new Error('COINGECKO_API_KEY is not set (local .env only)');
   if (!['new_pools', 'trending_pools'].includes(kind)) throw new Error(`unknown pool list: ${kind}`);
-  const res = await fetch(`${BASE}/onchain/networks/solana/${kind}`, {
-    headers: { 'x-cg-pro-api-key': apiKey, accept: 'application/json' },
+  const { base, header } = apiConfig();
+  const res = await fetch(`${base}/onchain/networks/solana/${kind}`, {
+    headers: { [header]: apiKey, accept: 'application/json' },
   });
   if (!res.ok) throw new Error(`CoinGecko onchain ${kind} failed: HTTP ${res.status}`);
   const json = await res.json();
