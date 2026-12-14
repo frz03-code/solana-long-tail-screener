@@ -1,63 +1,313 @@
 {
-  "source": "SAMPLE data (no COINGECKO_API_KEY set) — not live pools",
-  "generatedAt": "2026-12-13T02:41:05.827Z",
+  "source": "live CoinGecko onchain (trending_pools, Solana network)",
+  "generatedAt": "2026-12-14T01:10:41.320Z",
   "attribution": "Data: CoinGecko",
   "rows": [
     {
-      "name": "EXAMPLE-A/SOL",
-      "address": null,
-      "liquidityUsd": 4200,
-      "volume24hUsd": 61000,
-      "poolAgeHours": 3,
-      "priceChange24hPct": 238,
+      "name": "BRUME / SOL",
+      "address": "A98T6KbEJwYEdeQu9D5xr8nXraRRhR8PrivxSZiTssFm",
+      "liquidityUsd": 17512.0236,
+      "volume24hUsd": 1437174.65032123,
+      "poolAgeHours": 14,
+      "priceChange24hPct": 249.506,
       "topHolderPct": null,
-      "score": 85,
+      "score": 73,
       "band": "HIGH",
       "reasons": [
-        "+30 liquidity only $4,200",
-        "+20 24h volume 14.5x liquidity (churn/wash risk)",
-        "+20 pool is 3h old",
-        "+15 24h price move 238%"
+        "+18 thin liquidity $17,512.024",
+        "+20 24h volume 82.1x liquidity (churn/wash risk)",
+        "+20 pool is 14h old",
+        "+15 24h price move 249.506%"
       ]
     },
     {
-      "name": "EXAMPLE-B/SOL",
-      "address": null,
-      "liquidityUsd": 38000,
-      "volume24hUsd": 52000,
-      "poolAgeHours": 50,
-      "priceChange24hPct": -46,
+      "name": "FAUCAT / SOL",
+      "address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+      "liquidityUsd": 7327.0824,
+      "volume24hUsd": 713215.222495155,
+      "poolAgeHours": 33,
+      "priceChange24hPct": -82.972,
+      "topHolderPct": null,
+      "score": 68,
+      "band": "HIGH",
+      "reasons": [
+        "+30 liquidity only $7,327.082",
+        "+20 24h volume 97.3x liquidity (churn/wash risk)",
+        "+10 pool is 1d old",
+        "+8 24h price move -82.972%"
+      ]
+    },
+    {
+      "name": "ZK256 / SOL",
+      "address": "5GrAJNKmA76uMqZJw1Sw8LAQ9T6h5pjJABCGYe6Jsvtc",
+      "liquidityUsd": 14025.105,
+      "volume24hUsd": 2105783.5982761,
+      "poolAgeHours": 21,
+      "priceChange24hPct": 64.358,
+      "topHolderPct": null,
+      "score": 66,
+      "band": "HIGH",
+      "reasons": [
+        "+18 thin liquidity $14,025.105",
+        "+20 24h volume 150.1x liquidity (churn/wash risk)",
+        "+20 pool is 21h old",
+        "+8 24h price move 64.358%"
+      ]
+    },
+    {
+      "name": "Punch / SOL",
+      "address": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
+      "liquidityUsd": 48638.4492,
+      "volume24hUsd": 1679000.83083384,
+      "poolAgeHours": 63,
+      "priceChange24hPct": 830.456,
+      "topHolderPct": null,
+      "score": 63,
+      "band": "MEDIUM",
+      "reasons": [
+        "+18 thin liquidity $48,638.449",
+        "+20 24h volume 34.5x liquidity (churn/wash risk)",
+        "+10 pool is 3d old",
+        "+15 24h price move 830.456%"
+      ]
+    },
+    {
+      "name": "CONCENTRIC / SOL",
+      "address": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+      "liquidityUsd": 16911.4923,
+      "volume24hUsd": 1285972.70196384,
+      "poolAgeHours": 27,
+      "priceChange24hPct": -71.153,
+      "topHolderPct": null,
+      "score": 56,
+      "band": "MEDIUM",
+      "reasons": [
+        "+18 thin liquidity $16,911.492",
+        "+20 24h volume 76.0x liquidity (churn/wash risk)",
+        "+10 pool is 1d old",
+        "+8 24h price move -71.153%"
+      ]
+    },
+    {
+      "name": "BEAT / SOL",
+      "address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+      "liquidityUsd": 61401.0445,
+      "volume24hUsd": 3607719.81717137,
+      "poolAgeHours": 44,
+      "priceChange24hPct": -70.83,
       "topHolderPct": null,
       "score": 46,
       "band": "MEDIUM",
       "reasons": [
-        "+18 thin liquidity $38,000",
-        "+10 24h volume 1.4x liquidity",
+        "+8 modest liquidity $61,401.045",
+        "+20 24h volume 58.8x liquidity (churn/wash risk)",
         "+10 pool is 2d old",
-        "+8 24h price move -46%"
+        "+8 24h price move -70.83%"
       ]
     },
     {
-      "name": "EXAMPLE-C/SOL",
-      "address": null,
-      "liquidityUsd": 210000,
-      "volume24hUsd": 90000,
-      "poolAgeHours": 720,
-      "priceChange24hPct": 6,
+      "name": "TWO / SOL",
+      "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "liquidityUsd": 128632.8513,
+      "volume24hUsd": 1432440.27409236,
+      "poolAgeHours": 109,
+      "priceChange24hPct": 82.308,
+      "topHolderPct": null,
+      "score": 46,
+      "band": "MEDIUM",
+      "reasons": [
+        "+8 modest liquidity $128,632.851",
+        "+20 24h volume 11.1x liquidity (churn/wash risk)",
+        "+10 pool is 5d old",
+        "+8 24h price move 82.308%"
+      ]
+    },
+    {
+      "name": "hacked / SOL",
+      "address": "BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8",
+      "liquidityUsd": 25013.9384,
+      "volume24hUsd": 327067.781656867,
+      "poolAgeHours": 443,
+      "priceChange24hPct": -73.509,
+      "topHolderPct": null,
+      "score": 46,
+      "band": "MEDIUM",
+      "reasons": [
+        "+18 thin liquidity $25,013.938",
+        "+20 24h volume 13.1x liquidity (churn/wash risk)",
+        "+8 24h price move -73.509%"
+      ]
+    },
+    {
+      "name": "snowball / SOL",
+      "address": "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS",
+      "liquidityUsd": 113264.7505,
+      "volume24hUsd": 766248.207023676,
+      "poolAgeHours": 8647,
+      "priceChange24hPct": 1023.687,
+      "topHolderPct": null,
+      "score": 43,
+      "band": "MEDIUM",
+      "reasons": [
+        "+8 modest liquidity $113,264.751",
+        "+20 24h volume 6.8x liquidity (churn/wash risk)",
+        "+15 24h price move 1023.687%"
+      ]
+    },
+    {
+      "name": "CALYPSO / ANT",
+      "address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+      "liquidityUsd": 105549.4409,
+      "volume24hUsd": 1786953.58371171,
+      "poolAgeHours": 53,
+      "priceChange24hPct": -32.44,
+      "topHolderPct": null,
+      "score": 38,
+      "band": "MEDIUM",
+      "reasons": [
+        "+8 modest liquidity $105,549.441",
+        "+20 24h volume 16.9x liquidity (churn/wash risk)",
+        "+10 pool is 2d old"
+      ]
+    },
+    {
+      "name": "PENGUIN / SOL",
+      "address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+      "liquidityUsd": 204981.4125,
+      "volume24hUsd": 807898.40636763,
+      "poolAgeHours": 7950,
+      "priceChange24hPct": 55.073,
+      "topHolderPct": null,
+      "score": 36,
+      "band": "MEDIUM",
+      "reasons": [
+        "+8 modest liquidity $204,981.413",
+        "+20 24h volume 3.9x liquidity (churn/wash risk)",
+        "+8 24h price move 55.073%"
+      ]
+    },
+    {
+      "name": "AgenC / SOL",
+      "address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+      "liquidityUsd": 160546.309,
+      "volume24hUsd": 947012.382103778,
+      "poolAgeHours": 5449,
+      "priceChange24hPct": 18.274,
+      "topHolderPct": null,
+      "score": 28,
+      "band": "LOWER",
+      "reasons": [
+        "+8 modest liquidity $160,546.309",
+        "+20 24h volume 5.9x liquidity (churn/wash risk)"
+      ]
+    },
+    {
+      "name": "JOB / SOL",
+      "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "liquidityUsd": 155378.6158,
+      "volume24hUsd": 1183944.83702403,
+      "poolAgeHours": 1134,
+      "priceChange24hPct": -9.353,
+      "topHolderPct": null,
+      "score": 28,
+      "band": "LOWER",
+      "reasons": [
+        "+8 modest liquidity $155,378.616",
+        "+20 24h volume 7.6x liquidity (churn/wash risk)"
+      ]
+    },
+    {
+      "name": "PUNCH / STONK",
+      "address": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
+      "liquidityUsd": 65160160.5588,
+      "volume24hUsd": 174915.951432982,
+      "poolAgeHours": 64,
+      "priceChange24hPct": 291.134,
+      "topHolderPct": null,
+      "score": 25,
+      "band": "LOWER",
+      "reasons": [
+        "+10 pool is 3d old",
+        "+15 24h price move 291.134%"
+      ]
+    },
+    {
+      "name": "Punch / SOL",
+      "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "liquidityUsd": 337036.9505,
+      "volume24hUsd": 2368107.31977718,
+      "poolAgeHours": 7480,
+      "priceChange24hPct": -3.176,
+      "topHolderPct": null,
+      "score": 20,
+      "band": "LOWER",
+      "reasons": [
+        "+20 24h volume 7.0x liquidity (churn/wash risk)"
+      ]
+    },
+    {
+      "name": "ETCHY / SOL",
+      "address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "liquidityUsd": 259516.1818,
+      "volume24hUsd": 694879.45296222,
+      "poolAgeHours": 557,
+      "priceChange24hPct": 47.104,
+      "topHolderPct": null,
+      "score": 18,
+      "band": "LOWER",
+      "reasons": [
+        "+10 24h volume 2.7x liquidity",
+        "+8 24h price move 47.104%"
+      ]
+    },
+    {
+      "name": "mihao / SOL",
+      "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "liquidityUsd": 206603.5651,
+      "volume24hUsd": 221703.712341655,
+      "poolAgeHours": 1184,
+      "priceChange24hPct": -20.587,
+      "topHolderPct": null,
+      "score": 18,
+      "band": "LOWER",
+      "reasons": [
+        "+8 modest liquidity $206,603.565",
+        "+10 24h volume 1.1x liquidity"
+      ]
+    },
+    {
+      "name": "FLOAT / SOL",
+      "address": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
+      "liquidityUsd": 168729.9036,
+      "volume24hUsd": 144514.289590912,
+      "poolAgeHours": 1107,
+      "priceChange24hPct": 34.572,
       "topHolderPct": null,
       "score": 8,
       "band": "LOWER",
       "reasons": [
-        "+8 modest liquidity $210,000"
+        "+8 modest liquidity $168,729.904"
       ]
     },
     {
-      "name": "EXAMPLE-D/SOL",
-      "address": null,
-      "liquidityUsd": 940000,
-      "volume24hUsd": 130000,
-      "poolAgeHours": 2160,
-      "priceChange24hPct": 2,
+      "name": "SI / NVDAx",
+      "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "liquidityUsd": 474552.4561,
+      "volume24hUsd": 70961.0680891297,
+      "poolAgeHours": 2001,
+      "priceChange24hPct": -6.061,
+      "topHolderPct": null,
+      "score": 0,
+      "band": "LOWER",
+      "reasons": []
+    },
+    {
+      "name": "ACT / SOL",
+      "address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "liquidityUsd": 1050037.0693,
+      "volume24hUsd": 975532.27192497,
+      "poolAgeHours": 18854,
+      "priceChange24hPct": -28.491,
       "topHolderPct": null,
       "score": 0,
       "band": "LOWER",
